@@ -4,7 +4,7 @@
 
 <img src="./assets/intro.svg" width="100%" alt="Hi, I'm Elsayed. Full-Stack Engineer from Egypt." />
 
-<a href="https://elsayed-ezzat.pages.dev/"><img src="./assets/btn-portfolio.svg" height="44" alt="Portfolio" /></a>&nbsp;<a href="https://www.linkedin.com/in/elsayedezzat/"><img src="./assets/btn-linkedin.svg" height="44" alt="LinkedIn" /></a>&nbsp;<a href="https://github.com/Junixrez"><img src="./assets/btn-github.svg" height="44" alt="GitHub" /></a>
+<a href="https://elsayed-ezzat.pages.dev/"><img src="./assets/btn-portfolio.svg" height="44" alt="Portfolio" /></a>&nbsp;<a href="https://www.linkedin.com/in/elsayedezzat/"><img src="./assets/btn-linkedin.svg" height="44" alt="LinkedIn" /></a>
 
 </div>
 
@@ -84,7 +84,7 @@ Maintainable codebases, Linux server setups, containerized services, and reliabl
 
 <img src="./assets/h-contact.svg" height="82" alt="Get in touch" />
 
-Want to talk software, architecture, or automations? Check out my **[Portfolio](https://elsayed-ezzat.pages.dev/)**, reach out on **[LinkedIn](https://www.linkedin.com/in/elsayedezzat/)**, or connect here on **[GitHub](https://github.com/Junixrez)**.
+Want to talk software, architecture, or automations? Check out my **[Portfolio](https://elsayed-ezzat.pages.dev/)** or reach out on **[LinkedIn](https://www.linkedin.com/in/elsayedezzat/)**.
 
 <br/>
 
