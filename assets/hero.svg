@@ -13,99 +13,63 @@
   <!-- Room background -->
   <rect x="0.5" y="0.5" width="899" height="259" rx="16" fill="#08120e" stroke="#183328"/>
   <rect x="20" y="20" width="860" height="176" fill="#0b1812"/>
-  <!-- Subtle Egyptian geometric frieze along top wall -->
-  <rect x="20" y="20" width="860" height="4" fill="#eab308" opacity="0.35"/>
-  <rect x="20" y="26" width="860" height="2" fill="#10b981" opacity="0.35"/>
 
-  <!-- Wide Window overlooking Giza Pyramids at night -->
-  <rect x="40" y="38" width="250" height="132" fill="#060913" stroke="#183328" stroke-width="4"/>
-  <!-- Night sky gradient bands -->
-  <rect x="42" y="114" width="246" height="24" fill="#0b1526"/>
-  <rect x="42" y="138" width="246" height="30" fill="#132033"/>
-  <!-- Desert horizon glow -->
-  <rect x="42" y="148" width="246" height="20" fill="#1c1917"/>
-  <rect x="42" y="156" width="246" height="12" fill="#292118"/>
+  <!-- Wide Window overlooking modern night city skyline -->
+  <rect x="40" y="36" width="244" height="134" fill="#050b09" stroke="#183328" stroke-width="4"/>
   <!-- Stars -->
-  <rect x="58" y="50" width="4" height="4" fill="#eab308" class="twinkle"/>
-  <rect x="102" y="62" width="4" height="4" fill="#94a3b8"/>
-  <rect x="148" y="48" width="4" height="4" fill="#10b981" class="twinkle2"/>
-  <rect x="192" y="56" width="4" height="4" fill="#94a3b8"/>
-  <rect x="224" y="46" width="4" height="4" fill="#eab308" class="twinkle"/>
+  <rect x="60" y="50" width="4" height="4" fill="#10b981" class="twinkle"/>
+  <rect x="108" y="60" width="4" height="4" fill="#94a3b8"/>
+  <rect x="168" y="46" width="4" height="4" fill="#eab308" class="twinkle2"/>
+  <rect x="218" y="56" width="4" height="4" fill="#94a3b8"/>
   <!-- Crescent Moon -->
-  <rect x="244" y="50" width="18" height="18" fill="#eab308"/>
-  <rect x="250" y="50" width="14" height="14" fill="#060913"/>
+  <rect x="242" y="48" width="16" height="16" fill="#eab308"/>
+  <rect x="248" y="48" width="12" height="12" fill="#050b09"/>
+  <!-- City skyline -->
+  <rect x="48" y="110" width="32" height="58" fill="#0d1e18"/>
+  <rect x="84" y="88" width="40" height="80" fill="#11271f"/>
+  <rect x="128" y="116" width="30" height="52" fill="#0d1e18"/>
+  <rect x="162" y="96" width="46" height="72" fill="#11271f"/>
+  <rect x="212" y="108" width="64" height="60" fill="#0d1e18"/>
+  <!-- City windows -->
+  <rect x="56" y="120" width="6" height="6" fill="#10b981" opacity="0.8"/>
+  <rect x="68" y="136" width="6" height="6" fill="#eab308" opacity="0.6"/>
+  <rect x="92" y="98" width="6" height="6" fill="#10b981" opacity="0.9"/>
+  <rect x="108" y="112" width="6" height="6" fill="#eab308" opacity="0.7" class="twinkle"/>
+  <rect x="92" y="130" width="6" height="6" fill="#10b981" opacity="0.5"/>
+  <rect x="172" y="106" width="6" height="6" fill="#10b981" opacity="0.85"/>
+  <rect x="190" y="122" width="6" height="6" fill="#eab308" opacity="0.6" class="twinkle2"/>
+  <rect x="224" y="120" width="6" height="6" fill="#10b981" opacity="0.75"/>
+  <rect x="248" y="134" width="6" height="6" fill="#eab308" opacity="0.8"/>
+  <!-- Window mullions -->
+  <rect x="160" y="36" width="4" height="134" fill="#183328"/>
+  <rect x="40" y="102" width="244" height="4" fill="#183328"/>
 
-  <!-- Great Pyramids of Giza (stepped pixel art, gold-lit left, lapis-shaded right) -->
-  <!-- Left Great Pyramid (Khufu) -->
-  <rect x="112" y="92" width="6" height="6" fill="#eab308"/>
-  <rect x="104" y="98" width="14" height="6" fill="#d97706"/>
-  <rect x="118" y="98" width="8" height="6" fill="#1e293b"/>
-  <rect x="96" y="104" width="22" height="8" fill="#b45309"/>
-  <rect x="118" y="104" width="16" height="8" fill="#1e293b"/>
-  <rect x="88" y="112" width="30" height="8" fill="#92400e"/>
-  <rect x="118" y="112" width="24" height="8" fill="#172030"/>
-  <rect x="78" y="120" width="40" height="10" fill="#78350f"/>
-  <rect x="118" y="120" width="34" height="10" fill="#111827"/>
-  <rect x="66" y="130" width="52" height="12" fill="#78350f"/>
-  <rect x="118" y="130" width="46" height="12" fill="#0f172a"/>
-  <rect x="54" y="142" width="64" height="14" fill="#5c280b"/>
-  <rect x="118" y="142" width="58" height="14" fill="#0b1120"/>
-  <!-- Right Medium Pyramid (Khafre) -->
-  <rect x="200" y="106" width="6" height="6" fill="#eab308"/>
-  <rect x="192" y="112" width="14" height="8" fill="#b45309"/>
-  <rect x="206" y="112" width="10" height="8" fill="#1e293b"/>
-  <rect x="182" y="120" width="24" height="10" fill="#92400e"/>
-  <rect x="206" y="120" width="20" height="10" fill="#172030"/>
-  <rect x="170" y="130" width="36" height="12" fill="#78350f"/>
-  <rect x="206" y="130" width="32" height="12" fill="#111827"/>
-  <rect x="158" y="142" width="48" height="14" fill="#5c280b"/>
-  <rect x="206" y="142" width="44" height="14" fill="#0b1120"/>
-  <!-- Far-right Small Pyramid (Menkaure) -->
-  <rect x="256" y="128" width="6" height="6" fill="#eab308"/>
-  <rect x="248" y="134" width="14" height="10" fill="#92400e"/>
-  <rect x="262" y="134" width="12" height="10" fill="#172030"/>
-  <rect x="240" y="144" width="22" height="12" fill="#5c280b"/>
-  <rect x="262" y="144" width="20" height="12" fill="#0b1120"/>
-  <!-- Subtle turquoise Nile river glint at base -->
-  <rect x="42" y="158" width="246" height="4" fill="#10b981" opacity="0.25"/>
-  <!-- Window frame mullions -->
-  <rect x="163" y="38" width="4" height="132" fill="#183328"/>
-  <rect x="40" y="102" width="250" height="4" fill="#183328"/>
-
-  <!-- Wall shelf (right) with Egyptian flag colors books + mini pyramid ornament -->
+  <!-- Wall shelf (right) -->
   <rect x="668" y="68" width="180" height="8" fill="#183328"/>
-  <rect x="680" y="40" width="12" height="28" fill="#ef4444"/>
-  <rect x="694" y="42" width="12" height="26" fill="#f8fafc"/>
-  <rect x="708" y="40" width="12" height="28" fill="#1f2937" stroke="#334155"/>
-  <rect x="722" y="44" width="10" height="24" fill="#eab308"/>
-  <rect x="770" y="48" width="4" height="4" fill="#eab308"/>
-<rect x="766" y="52" width="8" height="4" fill="#eab308"/>
-<rect x="774" y="52" width="4" height="4" fill="#b45309"/>
-<rect x="762" y="56" width="12" height="4" fill="#eab308"/>
-<rect x="774" y="56" width="8" height="4" fill="#b45309"/>
-<rect x="758" y="60" width="16" height="4" fill="#eab308"/>
-<rect x="774" y="60" width="12" height="4" fill="#b45309"/>
-<rect x="754" y="64" width="20" height="4" fill="#eab308"/>
-<rect x="774" y="64" width="16" height="4" fill="#b45309"/>
+  <rect x="682" y="40" width="12" height="28" fill="#10b981"/>
+  <rect x="696" y="44" width="10" height="24" fill="#38bdf8"/>
+  <rect x="708" y="38" width="12" height="30" fill="#eab308"/>
+  <rect x="722" y="44" width="10" height="24" fill="#64748b"/>
   <!-- Plant on shelf -->
-  <rect x="806" y="52" width="20" height="16" fill="#9a3412"/>
-  <rect x="802" y="48" width="28" height="6" fill="#c2410c"/>
-  <rect x="810" y="36" width="6" height="12" fill="#10b981"/>
-  <rect x="818" y="32" width="6" height="16" fill="#0d9488"/>
+  <rect x="798" y="52" width="20" height="16" fill="#334155"/>
+  <rect x="794" y="48" width="28" height="6" fill="#475569"/>
+  <rect x="802" y="36" width="6" height="12" fill="#10b981"/>
+  <rect x="810" y="32" width="6" height="16" fill="#059669"/>
+  <rect x="796" y="40" width="6" height="8" fill="#059669"/>
 
-  <!-- Ambient turquoise monitor glow -->
+  <!-- Ambient emerald monitor glow -->
   <rect x="316" y="48" width="330" height="136" fill="#10b981" opacity="0.06"/>
 
   <!-- Desk -->
   <rect x="20" y="196" width="860" height="14" fill="#183328"/>
-  <rect x="20" y="210" width="860" height="30" fill="#0c121e"/>
+  <rect x="20" y="210" width="860" height="30" fill="#0a1510"/>
 
   <!-- Left Monitor (Code Editor) -->
-  <rect x="326" y="66" width="184" height="110" fill="#131c2e" stroke="#26354d" stroke-width="4"/>
-  <rect x="334" y="74" width="168" height="94" fill="#060911"/>
+  <rect x="326" y="66" width="184" height="110" fill="#10221b" stroke="#224235" stroke-width="4"/>
+  <rect x="334" y="74" width="168" height="94" fill="#050b09"/>
   <rect x="410" y="176" width="16" height="20" fill="#183328"/>
-  <rect x="390" y="192" width="56" height="6" fill="#26354d"/>
-  <rect x="334" y="74" width="168" height="10" fill="#0f172a"/>
+  <rect x="390" y="192" width="56" height="6" fill="#224235"/>
+  <rect x="334" y="74" width="168" height="10" fill="#0c1a14"/>
   <rect x="340" y="77" width="4" height="4" fill="#ef4444"/>
   <rect x="348" y="77" width="4" height="4" fill="#eab308"/>
   <rect x="356" y="77" width="4" height="4" fill="#10b981"/>
@@ -122,10 +86,10 @@
   <rect x="364" y="152" width="6" height="6" fill="#10b981" class="cur"/>
 
   <!-- Right Monitor (Terminal) -->
-  <rect x="524" y="78" width="136" height="98" fill="#131c2e" stroke="#26354d" stroke-width="4"/>
-  <rect x="532" y="86" width="120" height="82" fill="#060911"/>
+  <rect x="524" y="78" width="136" height="98" fill="#10221b" stroke="#224235" stroke-width="4"/>
+  <rect x="532" y="86" width="120" height="82" fill="#050b09"/>
   <rect x="584" y="176" width="16" height="20" fill="#183328"/>
-  <rect x="566" y="192" width="52" height="6" fill="#26354d"/>
+  <rect x="566" y="192" width="52" height="6" fill="#224235"/>
   <rect x="540" y="94" width="10" height="5" fill="#10b981"/>
   <rect x="554" y="94" width="64" height="5" fill="#e2e8f0"/>
   <rect x="540" y="106" width="84" height="5" fill="#eab308"/>
@@ -133,25 +97,25 @@
   <rect x="540" y="130" width="96" height="5" fill="#64748b"/>
   <rect x="540" y="142" width="44" height="5" fill="#eab308"/>
   <rect x="540" y="154" width="10" height="5" fill="#10b981"/>
-  <rect x="554" y="154" width="6" height="6" fill="#eab308" class="cur"/>
+  <rect x="554" y="154" width="6" height="6" fill="#10b981" class="cur"/>
 
   <!-- Keyboard & Mouse -->
-  <rect x="380" y="200" width="104" height="8" fill="#26354d"/>
+  <rect x="380" y="200" width="104" height="8" fill="#224235"/>
   <rect x="386" y="202" width="92" height="4" fill="#10b981" opacity="0.55"/>
-  <rect x="500" y="200" width="18" height="8" fill="#26354d"/>
+  <rect x="500" y="200" width="18" height="8" fill="#224235"/>
 
-  <!-- Egyptian Tea / Coffee Mug -->
+  <!-- Coffee Mug -->
   <rect x="698" y="170" width="24" height="26" fill="#f8fafc"/>
   <rect x="722" y="176" width="8" height="14" fill="none" stroke="#f8fafc" stroke-width="4"/>
-  <rect x="702" y="178" width="16" height="6" fill="#eab308"/>
+  <rect x="702" y="178" width="16" height="6" fill="#10b981"/>
   <rect x="704" y="154" width="4" height="10" fill="#94a3b8" class="steam1"/>
   <rect x="714" y="148" width="4" height="12" fill="#94a3b8" class="steam2"/>
 
   <!-- PC Tower -->
-  <rect x="766" y="116" width="64" height="80" fill="#0f172a" stroke="#26354d" stroke-width="4"/>
-  <rect x="778" y="128" width="40" height="4" fill="#26354d"/>
-  <rect x="778" y="138" width="40" height="4" fill="#26354d"/>
-  <rect x="778" y="148" width="40" height="4" fill="#26354d"/>
-  <rect x="778" y="176" width="10" height="6" fill="#eab308" class="led"/>
-  <rect x="794" y="176" width="6" height="6" fill="#10b981"/>
+  <rect x="766" y="116" width="64" height="80" fill="#0c1a14" stroke="#224235" stroke-width="4"/>
+  <rect x="778" y="128" width="40" height="4" fill="#224235"/>
+  <rect x="778" y="138" width="40" height="4" fill="#224235"/>
+  <rect x="778" y="148" width="40" height="4" fill="#224235"/>
+  <rect x="778" y="176" width="10" height="6" fill="#10b981" class="led"/>
+  <rect x="794" y="176" width="6" height="6" fill="#eab308"/>
 </svg>
