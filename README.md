@@ -1,8 +1,8 @@
 <div align="center">
 
-<a href="https://elsayed-ezzat.pages.dev/"><img src="./assets/hero.svg" width="100%" alt="Cairo night pixel-art coding scene overlooking the Pyramids of Giza" /></a>
+<a href="https://elsayed-ezzat.pages.dev/"><img src="./assets/hero.svg" width="100%" alt="Pixel-art late-night coding setup" /></a>
 
-<img src="./assets/intro.svg" width="100%" alt="Hi, I'm Elsayed. Full-Stack Engineer from Egypt." />
+<img src="./assets/intro.svg" width="100%" alt="Hi, I'm Elsayed. Full-Stack Engineer — MEARN, Laravel & Automations." />
 
 <a href="https://elsayed-ezzat.pages.dev/"><img src="./assets/btn-portfolio.svg" height="44" alt="Portfolio" /></a>&nbsp;<a href="https://www.linkedin.com/in/elsayedezzat/"><img src="./assets/btn-linkedin.svg" height="44" alt="LinkedIn" /></a>
 
@@ -10,7 +10,7 @@
 
 <br/>
 
-Software Developer from **Egypt 🇪🇬** at **ABMEGYPT** — I build production full-stack applications, scalable APIs, and AI/workflow automations with the **MEARN Stack** (**MongoDB, Express, Angular, React, Next.js, NestJS & Node.js**), **Laravel / PHP / MySQL**, and **Linux**. Most of my production work lives in private company and client repositories.
+Software Developer at **ABMEGYPT** — I build production full-stack applications, scalable APIs, and AI/workflow automations with the **MEARN Stack** (**MongoDB, Express, Angular, React, Next.js, NestJS & Node.js**), **Laravel / PHP / MySQL**, and **Linux**. Most of my production work lives in private company and client repositories.
 
 <br/>
 
@@ -72,11 +72,7 @@ Maintainable codebases, Linux server setups, containerized services, and reliabl
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Junixrez/Junixrez/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Junixrez/Junixrez/output/snake-light.svg" />
-  <img alt="Contribution graph" src="https://raw.githubusercontent.com/Junixrez/Junixrez/output/snake-dark.svg" width="100%" />
-</picture>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Junixrez&bg_color=08120e&color=10b981&line=eab308&point=10b981&area=true&hide_border=false&custom_title=Contribution%20Graph" width="100%" alt="Contribution Graph" />
 
 </div>
 
@@ -88,4 +84,4 @@ Want to talk software, architecture, or automations? Check out my **[Portfolio](
 
 <br/>
 
-<img src="./assets/footer.svg" width="100%" alt="Built in Egypt · Shipped worldwide!" />
+<img src="./assets/footer.svg" width="100%" alt="Build clean. Ship fast!" />
