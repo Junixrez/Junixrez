@@ -70,14 +70,6 @@ Maintainable codebases, Linux server setups, containerized services, and reliabl
 
 <br/>
 
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Junixrez&bg_color=08120e&color=10b981&line=eab308&point=10b981&area=true&hide_border=false&custom_title=Contribution%20Graph" width="100%" alt="Contribution Graph" />
-
-</div>
-
-<br/>
-
 <img src="./assets/h-contact.svg" height="82" alt="Get in touch" />
 
 Want to talk software, architecture, or automations? Check out my **[Portfolio](https://elsayed-ezzat.pages.dev/)** or reach out on **[LinkedIn](https://www.linkedin.com/in/elsayedezzat/)**.
